@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --color-ivory: #FAF8F5;
+  --color-linen: #F2EFE9;
+  --color-stone-border: #E5DFD5;
+  --color-charcoal: #1C1917;
+  --color-ink-muted: #57534E;
+  --color-crimson: #9F1239;
+  --color-crimson-dark: #881337;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F5;
+    color: #1C1917;
+  }
+
+  body {
+    font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    background-color: #FAF8F5;
+    color: #1C1917;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes rangmanchRunway {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-rangmanch-runway {
+  animation: rangmanchRunway 42s linear infinite;
+}
+
